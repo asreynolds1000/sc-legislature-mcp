@@ -59,7 +59,7 @@ Or install the package globally:
 npm install -g sc-legislature-mcp
 ```
 
-Requires **Node.js >= 20**.
+Requires **Node.js 22.12 or later**.
 
 ## Configuration
 
